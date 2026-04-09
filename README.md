@@ -2,6 +2,9 @@
 
 Full-stack task manager with a Laravel 13 REST API and React + TypeScript + Tailwind frontend. Containerized with Docker (API, MySQL, Vite dev server).
 
+## Demo video
+https://jam.dev/c/21fef2b9-793e-497b-9d00-a9ba6047441f
+
 ## Quick start (Docker)
 ```bash
 # Clone repository
